@@ -1,0 +1,12 @@
+{
+  "ads_unites": {
+    "NetworkAds": "applovin",
+    "dontShowAnyAds": "true",
+    "MAX_NUMBER_INTER_SHOW": 1,
+    "INTER_MIN_INTERVAL_SEC": 120,
+    "showInterstitial": "true",
+    "showRewarded": "true",
+    "showBanner": "true",
+    "showNative": "true"
+  }
+}
